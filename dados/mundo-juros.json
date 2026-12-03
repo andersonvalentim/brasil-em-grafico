@@ -1,9 +1,9 @@
 {
  "id": "mundo-juros",
- "geradoEm": "2026-12-01T00:40:19.808Z",
+ "geradoEm": "2026-12-03T14:09:53.269Z",
  "origem": "api",
  "fonte": "https://data.bis.org/topics/CBPOL",
- "ultimoPeriodo": "2026-10",
+ "ultimoPeriodo": "2026-11",
  "observacoes": [
   {
    "local": "BR",
@@ -6967,6 +6967,12 @@
   },
   {
    "local": "BR",
+   "categoria": "Arábia Saudita",
+   "periodo": "2026-10",
+   "valor": 4.5
+  },
+  {
+   "local": "BR",
    "categoria": "Brasil",
    "periodo": "2026-10",
    "valor": 13.75
@@ -6976,6 +6982,90 @@
    "categoria": "Austrália",
    "periodo": "2026-10",
    "valor": 4.6
+  },
+  {
+   "local": "BR",
+   "categoria": "China",
+   "periodo": "2026-11",
+   "valor": 3
+  },
+  {
+   "local": "BR",
+   "categoria": "Chile",
+   "periodo": "2026-11",
+   "valor": 4.5
+  },
+  {
+   "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2026-11",
+   "valor": 2.5
+  },
+  {
+   "local": "BR",
+   "categoria": "Reino Unido",
+   "periodo": "2026-11",
+   "valor": 4
+  },
+  {
+   "local": "BR",
+   "categoria": "Japão",
+   "periodo": "2026-11",
+   "valor": 1.25
+  },
+  {
+   "local": "BR",
+   "categoria": "Indonésia",
+   "periodo": "2026-11",
+   "valor": 6
+  },
+  {
+   "local": "BR",
+   "categoria": "México",
+   "periodo": "2026-11",
+   "valor": 6.25
+  },
+  {
+   "local": "BR",
+   "categoria": "Rússia",
+   "periodo": "2026-11",
+   "valor": 14
+  },
+  {
+   "local": "BR",
+   "categoria": "Peru",
+   "periodo": "2026-11",
+   "valor": 4.5
+  },
+  {
+   "local": "BR",
+   "categoria": "África do Sul",
+   "periodo": "2026-11",
+   "valor": 7.25
+  },
+  {
+   "local": "BR",
+   "categoria": "Estados Unidos",
+   "periodo": "2026-11",
+   "valor": 3.875
+  },
+  {
+   "local": "BR",
+   "categoria": "Zona do euro",
+   "periodo": "2026-11",
+   "valor": 2.5
+  },
+  {
+   "local": "BR",
+   "categoria": "Arábia Saudita",
+   "periodo": "2026-11",
+   "valor": 4.5
+  },
+  {
+   "local": "BR",
+   "categoria": "Brasil",
+   "periodo": "2026-11",
+   "valor": 13.75
   }
  ]
 }
