@@ -1,15 +1,10 @@
 {
  "id": "dolar",
- "geradoEm": "2026-12-08T22:47:11.942Z",
+ "geradoEm": "2026-12-10T01:57:27.911Z",
  "origem": "api",
  "fonte": "https://www3.bcb.gov.br/sgspub/",
- "ultimoPeriodo": "2026-12-08",
+ "ultimoPeriodo": "2026-12-09",
  "observacoes": [
-  {
-   "local": "BR",
-   "periodo": "2026-05-22",
-   "valor": 5.014
-  },
   {
    "local": "BR",
    "periodo": "2026-05-25",
@@ -694,6 +689,11 @@
    "local": "BR",
    "periodo": "2026-12-08",
    "valor": 5.7726
+  },
+  {
+   "local": "BR",
+   "periodo": "2026-12-09",
+   "valor": 5.6853
   }
  ]
 }
