@@ -1,6 +1,6 @@
 {
  "id": "ipca-saude-educacao",
- "geradoEm": "2026-11-12T19:19:33.287Z",
+ "geradoEm": "2026-12-12T04:46:17.942Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
  "ultimoPeriodo": "2026",
@@ -278,31 +278,31 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 3.1,
+   "valor": 2.94,
    "categoria": "Remédios"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 6.82,
+   "valor": 6.9,
    "categoria": "Consulta médica"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 6.81,
+   "valor": 6.73,
    "categoria": "Dentista"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 5.02,
+   "valor": 5.32,
    "categoria": "Exame de laboratório"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.58,
+   "valor": 5.02,
    "categoria": "Plano de saúde"
   },
   {
@@ -331,6 +331,6 @@
   }
  ],
  "notas": {
-  "anoParcialAte": "2026-10"
+  "anoParcialAte": "2026-11"
  }
 }

@@ -1,6 +1,6 @@
 {
  "id": "ipca-comer-fora",
- "geradoEm": "2026-11-12T19:19:32.827Z",
+ "geradoEm": "2026-12-12T04:46:16.802Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
  "ultimoPeriodo": "2026",
@@ -188,41 +188,41 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.42,
+   "valor": 5.29,
    "categoria": "Refeição"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.91,
+   "valor": 6.12,
    "categoria": "Lanche"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 8.49,
+   "valor": 8.83,
    "categoria": "Cafezinho"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 3.49,
+   "valor": 4.02,
    "categoria": "Cerveja"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.53,
+   "valor": 5.05,
    "categoria": "Sorvete"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 5.07,
+   "valor": 5.82,
    "categoria": "Refrigerante e água"
   }
  ],
  "notas": {
-  "anoParcialAte": "2026-10"
+  "anoParcialAte": "2026-11"
  }
 }

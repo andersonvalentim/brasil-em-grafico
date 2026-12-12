@@ -1,95 +1,10 @@
 {
  "id": "ipca-12m",
- "geradoEm": "2026-11-12T19:19:30.862Z",
+ "geradoEm": "2026-12-12T04:46:11.923Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
- "ultimoPeriodo": "2026-10",
+ "ultimoPeriodo": "2026-11",
  "observacoes": [
-  {
-   "local": "AC",
-   "periodo": "2024-11",
-   "valor": 5.3
-  },
-  {
-   "local": "BA",
-   "periodo": "2024-11",
-   "valor": 4.62
-  },
-  {
-   "local": "BR",
-   "periodo": "2024-11",
-   "valor": 4.87
-  },
-  {
-   "local": "CE",
-   "periodo": "2024-11",
-   "valor": 5.1
-  },
-  {
-   "local": "DF",
-   "periodo": "2024-11",
-   "valor": 4.47
-  },
-  {
-   "local": "ES",
-   "periodo": "2024-11",
-   "valor": 4.32
-  },
-  {
-   "local": "GO",
-   "periodo": "2024-11",
-   "valor": 5.18
-  },
-  {
-   "local": "MA",
-   "periodo": "2024-11",
-   "valor": 6.22
-  },
-  {
-   "local": "MG",
-   "periodo": "2024-11",
-   "valor": 6.54
-  },
-  {
-   "local": "MS",
-   "periodo": "2024-11",
-   "valor": 5.06
-  },
-  {
-   "local": "PA",
-   "periodo": "2024-11",
-   "valor": 4.8
-  },
-  {
-   "local": "PE",
-   "periodo": "2024-11",
-   "valor": 4.22
-  },
-  {
-   "local": "PR",
-   "periodo": "2024-11",
-   "valor": 4.22
-  },
-  {
-   "local": "RJ",
-   "periodo": "2024-11",
-   "valor": 4.76
-  },
-  {
-   "local": "RS",
-   "periodo": "2024-11",
-   "valor": 3.49
-  },
-  {
-   "local": "SE",
-   "periodo": "2024-11",
-   "valor": 3.82
-  },
-  {
-   "local": "SP",
-   "periodo": "2024-11",
-   "valor": 5.04
-  },
   {
    "local": "AC",
    "periodo": "2024-12",
@@ -2044,6 +1959,91 @@
    "local": "SP",
    "periodo": "2026-10",
    "valor": 4.94
+  },
+  {
+   "local": "AC",
+   "periodo": "2026-11",
+   "valor": 4.2
+  },
+  {
+   "local": "BA",
+   "periodo": "2026-11",
+   "valor": 5.4
+  },
+  {
+   "local": "BR",
+   "periodo": "2026-11",
+   "valor": 4.82
+  },
+  {
+   "local": "CE",
+   "periodo": "2026-11",
+   "valor": 5.22
+  },
+  {
+   "local": "DF",
+   "periodo": "2026-11",
+   "valor": 4.68
+  },
+  {
+   "local": "ES",
+   "periodo": "2026-11",
+   "valor": 4.98
+  },
+  {
+   "local": "GO",
+   "periodo": "2026-11",
+   "valor": 5.65
+  },
+  {
+   "local": "MA",
+   "periodo": "2026-11",
+   "valor": 5.49
+  },
+  {
+   "local": "MG",
+   "periodo": "2026-11",
+   "valor": 5.22
+  },
+  {
+   "local": "MS",
+   "periodo": "2026-11",
+   "valor": 6.08
+  },
+  {
+   "local": "PA",
+   "periodo": "2026-11",
+   "valor": 4.52
+  },
+  {
+   "local": "PE",
+   "periodo": "2026-11",
+   "valor": 5.1
+  },
+  {
+   "local": "PR",
+   "periodo": "2026-11",
+   "valor": 2.02
+  },
+  {
+   "local": "RJ",
+   "periodo": "2026-11",
+   "valor": 5.1
+  },
+  {
+   "local": "RS",
+   "periodo": "2026-11",
+   "valor": 5.12
+  },
+  {
+   "local": "SE",
+   "periodo": "2026-11",
+   "valor": 5.57
+  },
+  {
+   "local": "SP",
+   "periodo": "2026-11",
+   "valor": 4.88
   }
  ]
 }

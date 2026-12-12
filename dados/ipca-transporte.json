@@ -1,6 +1,6 @@
 {
  "id": "ipca-transporte",
- "geradoEm": "2026-11-12T19:19:33.659Z",
+ "geradoEm": "2026-12-12T04:46:18.304Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
  "ultimoPeriodo": "2026",
@@ -314,59 +314,59 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 6.47,
+   "valor": 6.51,
    "categoria": "Ônibus intermunicipal"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -1.72,
+   "valor": -11.12,
    "categoria": "Passagem aérea"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 0,
+   "valor": -0.46,
    "categoria": "Carro novo"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -0.89,
+   "valor": -1.25,
    "categoria": "Seguro do carro"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 8.31,
+   "valor": 8.7,
    "categoria": "Conserto de carro"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.97,
+   "valor": 4.29,
    "categoria": "Gasolina"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -6.06,
+   "valor": -2.92,
    "categoria": "Etanol"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 17.17,
+   "valor": 17.42,
    "categoria": "Óleo diesel"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -13.14,
+   "valor": -7.05,
    "categoria": "Transporte por aplicativo"
   }
  ],
  "notas": {
-  "anoParcialAte": "2026-10"
+  "anoParcialAte": "2026-11"
  }
 }

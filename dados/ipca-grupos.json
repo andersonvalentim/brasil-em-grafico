@@ -1,6 +1,6 @@
 {
  "id": "ipca-grupos",
- "geradoEm": "2026-11-12T19:19:33.044Z",
+ "geradoEm": "2026-12-12T04:46:17.594Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
  "ultimoPeriodo": "2026",
@@ -278,43 +278,43 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 5.46,
+   "valor": 7.25,
    "categoria": "Comida e bebida"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 3.82,
+   "valor": 4.14,
    "categoria": "Moradia"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 3.26,
+   "valor": 2.63,
    "categoria": "Móveis e eletrodomésticos"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 2.24,
+   "valor": 2.15,
    "categoria": "Roupas e calçados"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 2.23,
+   "valor": 1.85,
    "categoria": "Transporte"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.92,
+   "valor": 4.6,
    "categoria": "Saúde e cuidados pessoais"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.61,
+   "valor": 5.27,
    "categoria": "Despesas pessoais"
   },
   {
@@ -326,11 +326,11 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 3.5,
+   "valor": 4.06,
    "categoria": "Comunicação"
   }
  ],
  "notas": {
-  "anoParcialAte": "2026-10"
+  "anoParcialAte": "2026-11"
  }
 }

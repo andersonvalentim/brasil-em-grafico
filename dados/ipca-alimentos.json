@@ -1,6 +1,6 @@
 {
  "id": "ipca-alimentos",
- "geradoEm": "2026-11-12T19:19:31.394Z",
+ "geradoEm": "2026-12-12T04:46:12.733Z",
  "origem": "api",
  "fonte": "https://sidra.ibge.gov.br/tabela/7060",
  "ultimoPeriodo": "2026",
@@ -518,107 +518,107 @@
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 10.01,
+   "valor": 12.53,
    "categoria": "Arroz"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 41.26,
+   "valor": 45.86,
    "categoria": "Batata"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 89.76,
+   "valor": 172.04,
    "categoria": "Tomate"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 80.1,
+   "valor": 113.25,
    "categoria": "Cebola"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -6.26,
+   "valor": -3.92,
    "categoria": "Açúcar"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -7.22,
+   "valor": -6.14,
    "categoria": "Banana-prata"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 9.32,
+   "valor": 13.19,
    "categoria": "Carnes"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 12.09,
+   "valor": 16.13,
    "categoria": "Contrafilé"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -2.27,
+   "valor": -2.75,
    "categoria": "Ovo"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.84,
+   "valor": 5.94,
    "categoria": "Pão francês"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -6.6,
+   "valor": -5.32,
    "categoria": "Óleo de soja"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -17.05,
+   "valor": -18.55,
    "categoria": "Café moído"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 38.22,
+   "valor": 37.82,
    "categoria": "Feijão carioca"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 26.15,
+   "valor": 22.61,
    "categoria": "Leite longa vida"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": -2.92,
+   "valor": -2.79,
    "categoria": "Frango inteiro"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 5.5,
+   "valor": 5.82,
    "categoria": "Queijo"
   },
   {
    "local": "BR",
    "periodo": "2026",
-   "valor": 4.98,
+   "valor": 5.41,
    "categoria": "Refrigerante e água mineral"
   }
  ],
  "notas": {
-  "anoParcialAte": "2026-10"
+  "anoParcialAte": "2026-11"
  }
 }
