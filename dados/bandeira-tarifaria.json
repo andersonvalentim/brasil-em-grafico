@@ -1,16 +1,10 @@
 {
  "id": "bandeira-tarifaria",
- "geradoEm": "2026-11-10T19:02:28.874Z",
+ "geradoEm": "2026-12-15T09:08:06.388Z",
  "origem": "api",
  "fonte": "https://dadosabertos.aneel.gov.br/",
- "ultimoPeriodo": "2026-11",
+ "ultimoPeriodo": "2026-12",
  "observacoes": [
-  {
-   "local": "BR",
-   "periodo": "2024-12",
-   "categoria": "Verde",
-   "valor": 0
-  },
   {
    "local": "BR",
    "periodo": "2025-01",
@@ -146,6 +140,12 @@
   {
    "local": "BR",
    "periodo": "2026-11",
+   "categoria": "Verde",
+   "valor": 0
+  },
+  {
+   "local": "BR",
+   "periodo": "2026-12",
    "categoria": "Verde",
    "valor": 0
   }
