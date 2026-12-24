@@ -1,51 +1,39 @@
 {
  "id": "mundo-mortalidade-infantil",
- "geradoEm": "2026-12-23T18:26:22.531Z",
+ "geradoEm": "2026-12-24T18:05:03.898Z",
  "origem": "api",
  "fonte": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-(probability-of-dying-between-birth-and-age-1-per-1000-live-births)",
  "ultimoPeriodo": "2024",
  "observacoes": [
   {
    "local": "BR",
-   "categoria": "México",
+   "categoria": "Rússia",
    "periodo": "2011",
-   "valor": 16.56
+   "valor": 8.14
   },
   {
    "local": "BR",
-   "categoria": "Arábia Saudita",
+   "categoria": "Índia",
    "periodo": "2011",
-   "valor": 9.65
+   "valor": 44.21
   },
   {
    "local": "BR",
-   "categoria": "Honduras",
+   "categoria": "Costa Rica",
    "periodo": "2011",
-   "valor": 19.42
+   "valor": 8.78
   },
   {
    "local": "BR",
-   "categoria": "Uruguai",
+   "categoria": "Turquia",
    "periodo": "2011",
-   "valor": 8.85
+   "valor": 13.62
   },
   {
    "local": "BR",
-   "categoria": "Paraguai",
+   "categoria": "Nicarágua",
    "periodo": "2011",
-   "valor": 21.85
-  },
-  {
-   "local": "BR",
-   "categoria": "África do Sul",
-   "periodo": "2011",
-   "valor": 34.51
-  },
-  {
-   "local": "BR",
-   "categoria": "Reino Unido",
-   "periodo": "2011",
-   "valor": 4.27
+   "valor": 19.03
   },
   {
    "local": "BR",
@@ -112,6 +100,48 @@
    "categoria": "Argentina",
    "periodo": "2011",
    "valor": 11.9
+  },
+  {
+   "local": "BR",
+   "categoria": "México",
+   "periodo": "2011",
+   "valor": 16.56
+  },
+  {
+   "local": "BR",
+   "categoria": "Arábia Saudita",
+   "periodo": "2011",
+   "valor": 9.65
+  },
+  {
+   "local": "BR",
+   "categoria": "Honduras",
+   "periodo": "2011",
+   "valor": 19.42
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2011",
+   "valor": 8.85
+  },
+  {
+   "local": "BR",
+   "categoria": "Paraguai",
+   "periodo": "2011",
+   "valor": 21.85
+  },
+  {
+   "local": "BR",
+   "categoria": "África do Sul",
+   "periodo": "2011",
+   "valor": 34.51
+  },
+  {
+   "local": "BR",
+   "categoria": "Reino Unido",
+   "periodo": "2011",
+   "valor": 4.27
   },
   {
    "local": "BR",
@@ -193,57 +223,51 @@
   },
   {
    "local": "BR",
-   "categoria": "Rússia",
-   "periodo": "2011",
-   "valor": 8.14
-  },
-  {
-   "local": "BR",
-   "categoria": "Índia",
-   "periodo": "2011",
-   "valor": 44.21
-  },
-  {
-   "local": "BR",
-   "categoria": "Costa Rica",
-   "periodo": "2011",
-   "valor": 8.78
-  },
-  {
-   "local": "BR",
-   "categoria": "Turquia",
-   "periodo": "2011",
-   "valor": 13.62
-  },
-  {
-   "local": "BR",
    "categoria": "Nicarágua",
-   "periodo": "2011",
-   "valor": 19.03
+   "periodo": "2012",
+   "valor": 17.98
   },
   {
    "local": "BR",
-   "categoria": "Japão",
+   "categoria": "Argentina",
    "periodo": "2012",
-   "valor": 2.23
+   "valor": 11.39
   },
   {
    "local": "BR",
-   "categoria": "Uruguai",
+   "categoria": "Colômbia",
    "periodo": "2012",
-   "valor": 8.54
+   "valor": 15.25
   },
   {
    "local": "BR",
-   "categoria": "Mundo",
+   "categoria": "Bolívia",
    "periodo": "2012",
-   "valor": 34.03
+   "valor": 28.03
   },
   {
    "local": "BR",
-   "categoria": "Honduras",
+   "categoria": "Venezuela",
    "periodo": "2012",
-   "valor": 18.79
+   "valor": 15.06
+  },
+  {
+   "local": "BR",
+   "categoria": "Coreia do Sul",
+   "periodo": "2012",
+   "valor": 3.09
+  },
+  {
+   "local": "BR",
+   "categoria": "El Salvador",
+   "periodo": "2012",
+   "valor": 14.28
+  },
+  {
+   "local": "BR",
+   "categoria": "Arábia Saudita",
+   "periodo": "2012",
+   "valor": 8.99
   },
   {
    "local": "BR",
@@ -310,6 +334,30 @@
    "categoria": "Indonésia",
    "periodo": "2012",
    "valor": 24.89
+  },
+  {
+   "local": "BR",
+   "categoria": "Japão",
+   "periodo": "2012",
+   "valor": 2.23
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2012",
+   "valor": 8.54
+  },
+  {
+   "local": "BR",
+   "categoria": "Mundo",
+   "periodo": "2012",
+   "valor": 34.03
+  },
+  {
+   "local": "BR",
+   "categoria": "Honduras",
+   "periodo": "2012",
+   "valor": 18.79
   },
   {
    "local": "BR",
@@ -391,75 +439,39 @@
   },
   {
    "local": "BR",
-   "categoria": "Nicarágua",
-   "periodo": "2012",
-   "valor": 17.98
-  },
-  {
-   "local": "BR",
-   "categoria": "Argentina",
-   "periodo": "2012",
-   "valor": 11.39
-  },
-  {
-   "local": "BR",
    "categoria": "Colômbia",
-   "periodo": "2012",
-   "valor": 15.25
-  },
-  {
-   "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2012",
-   "valor": 28.03
-  },
-  {
-   "local": "BR",
-   "categoria": "Venezuela",
-   "periodo": "2012",
-   "valor": 15.06
-  },
-  {
-   "local": "BR",
-   "categoria": "Coreia do Sul",
-   "periodo": "2012",
-   "valor": 3.09
-  },
-  {
-   "local": "BR",
-   "categoria": "El Salvador",
-   "periodo": "2012",
-   "valor": 14.28
-  },
-  {
-   "local": "BR",
-   "categoria": "Arábia Saudita",
-   "periodo": "2012",
-   "valor": 8.99
-  },
-  {
-   "local": "BR",
-   "categoria": "Rússia",
    "periodo": "2013",
-   "valor": 7.59
+   "valor": 14.78
   },
   {
    "local": "BR",
-   "categoria": "Indonésia",
+   "categoria": "Paraguai",
    "periodo": "2013",
-   "valor": 23.89
+   "valor": 20.59
   },
   {
    "local": "BR",
-   "categoria": "Coreia do Sul",
+   "categoria": "Américas",
    "periodo": "2013",
-   "valor": 3.01
+   "valor": 13.34
   },
   {
    "local": "BR",
-   "categoria": "Itália",
+   "categoria": "Brasil",
    "periodo": "2013",
-   "valor": 3.13
+   "valor": 14.37
+  },
+  {
+   "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2013",
+   "valor": 4.77
+  },
+  {
+   "local": "BR",
+   "categoria": "Peru",
+   "periodo": "2013",
+   "valor": 14.66
   },
   {
    "local": "BR",
@@ -520,6 +532,30 @@
    "categoria": "Guatemala",
    "periodo": "2013",
    "valor": 24.94
+  },
+  {
+   "local": "BR",
+   "categoria": "Rússia",
+   "periodo": "2013",
+   "valor": 7.59
+  },
+  {
+   "local": "BR",
+   "categoria": "Indonésia",
+   "periodo": "2013",
+   "valor": 23.89
+  },
+  {
+   "local": "BR",
+   "categoria": "Coreia do Sul",
+   "periodo": "2013",
+   "valor": 3.01
+  },
+  {
+   "local": "BR",
+   "categoria": "Itália",
+   "periodo": "2013",
+   "valor": 3.13
   },
   {
    "local": "BR",
@@ -619,63 +655,69 @@
   },
   {
    "local": "BR",
-   "categoria": "Colômbia",
-   "periodo": "2013",
-   "valor": 14.78
+   "categoria": "Austrália",
+   "periodo": "2014",
+   "valor": 3.36
+  },
+  {
+   "local": "BR",
+   "categoria": "África do Sul",
+   "periodo": "2014",
+   "valor": 30.7
+  },
+  {
+   "local": "BR",
+   "categoria": "Bolívia",
+   "periodo": "2014",
+   "valor": 24.89
   },
   {
    "local": "BR",
    "categoria": "Paraguai",
-   "periodo": "2013",
-   "valor": 20.59
+   "periodo": "2014",
+   "valor": 19.98
   },
   {
    "local": "BR",
-   "categoria": "Américas",
-   "periodo": "2013",
-   "valor": 13.34
+   "categoria": "Guatemala",
+   "periodo": "2014",
+   "valor": 24
   },
   {
    "local": "BR",
    "categoria": "Brasil",
-   "periodo": "2013",
-   "valor": 14.37
+   "periodo": "2014",
+   "valor": 14.01
   },
   {
    "local": "BR",
-   "categoria": "Canadá",
-   "periodo": "2013",
-   "valor": 4.77
+   "categoria": "Mundo",
+   "periodo": "2014",
+   "valor": 32.11
   },
   {
    "local": "BR",
    "categoria": "Peru",
-   "periodo": "2013",
-   "valor": 14.66
+   "periodo": "2014",
+   "valor": 14.2
   },
   {
    "local": "BR",
-   "categoria": "China",
+   "categoria": "Canadá",
    "periodo": "2014",
-   "valor": 8.91
+   "valor": 4.71
   },
   {
    "local": "BR",
-   "categoria": "Costa Rica",
+   "categoria": "Colômbia",
    "periodo": "2014",
-   "valor": 7.98
+   "valor": 14.32
   },
   {
    "local": "BR",
-   "categoria": "Itália",
+   "categoria": "Panamá",
    "periodo": "2014",
-   "valor": 3.06
-  },
-  {
-   "local": "BR",
-   "categoria": "Turquia",
-   "periodo": "2014",
-   "valor": 11.52
+   "valor": 13.77
   },
   {
    "local": "BR",
@@ -751,6 +793,30 @@
   },
   {
    "local": "BR",
+   "categoria": "China",
+   "periodo": "2014",
+   "valor": 8.91
+  },
+  {
+   "local": "BR",
+   "categoria": "Costa Rica",
+   "periodo": "2014",
+   "valor": 7.98
+  },
+  {
+   "local": "BR",
+   "categoria": "Itália",
+   "periodo": "2014",
+   "valor": 3.06
+  },
+  {
+   "local": "BR",
+   "categoria": "Turquia",
+   "periodo": "2014",
+   "valor": 11.52
+  },
+  {
+   "local": "BR",
    "categoria": "Honduras",
    "periodo": "2014",
    "valor": 17.6
@@ -805,99 +871,21 @@
   },
   {
    "local": "BR",
-   "categoria": "Austrália",
-   "periodo": "2014",
-   "valor": 3.36
+   "categoria": "República Dominicana",
+   "periodo": "2015",
+   "valor": 31.02
   },
   {
    "local": "BR",
-   "categoria": "África do Sul",
-   "periodo": "2014",
-   "valor": 30.7
-  },
-  {
-   "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2014",
-   "valor": 24.89
-  },
-  {
-   "local": "BR",
-   "categoria": "Paraguai",
-   "periodo": "2014",
-   "valor": 19.98
-  },
-  {
-   "local": "BR",
-   "categoria": "Guatemala",
-   "periodo": "2014",
-   "valor": 24
-  },
-  {
-   "local": "BR",
-   "categoria": "Brasil",
-   "periodo": "2014",
-   "valor": 14.01
-  },
-  {
-   "local": "BR",
-   "categoria": "Mundo",
-   "periodo": "2014",
-   "valor": 32.11
-  },
-  {
-   "local": "BR",
-   "categoria": "Peru",
-   "periodo": "2014",
-   "valor": 14.2
+   "categoria": "Japão",
+   "periodo": "2015",
+   "valor": 2.02
   },
   {
    "local": "BR",
    "categoria": "Canadá",
-   "periodo": "2014",
-   "valor": 4.71
-  },
-  {
-   "local": "BR",
-   "categoria": "Colômbia",
-   "periodo": "2014",
-   "valor": 14.32
-  },
-  {
-   "local": "BR",
-   "categoria": "Panamá",
-   "periodo": "2014",
-   "valor": 13.77
-  },
-  {
-   "local": "BR",
-   "categoria": "Mundo",
    "periodo": "2015",
-   "valor": 31.47
-  },
-  {
-   "local": "BR",
-   "categoria": "Honduras",
-   "periodo": "2015",
-   "valor": 17.01
-  },
-  {
-   "local": "BR",
-   "categoria": "Chile",
-   "periodo": "2015",
-   "valor": 6.8
-  },
-  {
-   "local": "BR",
-   "categoria": "El Salvador",
-   "periodo": "2015",
-   "valor": 12.56
-  },
-  {
-   "local": "BR",
-   "categoria": "México",
-   "periodo": "2015",
-   "valor": 15.05
+   "valor": 4.65
   },
   {
    "local": "BR",
@@ -976,6 +964,36 @@
    "categoria": "Reino Unido",
    "periodo": "2015",
    "valor": 3.86
+  },
+  {
+   "local": "BR",
+   "categoria": "Mundo",
+   "periodo": "2015",
+   "valor": 31.47
+  },
+  {
+   "local": "BR",
+   "categoria": "Honduras",
+   "periodo": "2015",
+   "valor": 17.01
+  },
+  {
+   "local": "BR",
+   "categoria": "Chile",
+   "periodo": "2015",
+   "valor": 6.8
+  },
+  {
+   "local": "BR",
+   "categoria": "El Salvador",
+   "periodo": "2015",
+   "valor": 12.56
+  },
+  {
+   "local": "BR",
+   "categoria": "México",
+   "periodo": "2015",
+   "valor": 15.05
   },
   {
    "local": "BR",
@@ -1069,57 +1087,51 @@
   },
   {
    "local": "BR",
-   "categoria": "República Dominicana",
-   "periodo": "2015",
-   "valor": 31.02
+   "categoria": "Panamá",
+   "periodo": "2016",
+   "valor": 13.48
   },
   {
    "local": "BR",
    "categoria": "Japão",
-   "periodo": "2015",
-   "valor": 2.02
-  },
-  {
-   "local": "BR",
-   "categoria": "Canadá",
-   "periodo": "2015",
-   "valor": 4.65
-  },
-  {
-   "local": "BR",
-   "categoria": "Canadá",
    "periodo": "2016",
-   "valor": 4.59
+   "valor": 1.96
   },
   {
    "local": "BR",
-   "categoria": "Paraguai",
+   "categoria": "Índia",
    "periodo": "2016",
-   "valor": 18.69
+   "valor": 34.55
   },
   {
    "local": "BR",
-   "categoria": "El Salvador",
+   "categoria": "Honduras",
    "periodo": "2016",
-   "valor": 12.04
+   "valor": 16.46
   },
   {
    "local": "BR",
-   "categoria": "Turquia",
+   "categoria": "Estados Unidos",
    "periodo": "2016",
-   "valor": 10.49
+   "valor": 5.69
   },
   {
    "local": "BR",
-   "categoria": "Américas",
+   "categoria": "Reino Unido",
    "periodo": "2016",
-   "valor": 12.84
+   "valor": 3.83
   },
   {
    "local": "BR",
-   "categoria": "Alemanha",
+   "categoria": "Coreia do Sul",
    "periodo": "2016",
-   "valor": 3.26
+   "valor": 2.79
+  },
+  {
+   "local": "BR",
+   "categoria": "Peru",
+   "periodo": "2016",
+   "valor": 13.44
   },
   {
    "local": "BR",
@@ -1174,6 +1186,42 @@
    "categoria": "Argentina",
    "periodo": "2016",
    "valor": 9.69
+  },
+  {
+   "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2016",
+   "valor": 4.59
+  },
+  {
+   "local": "BR",
+   "categoria": "Paraguai",
+   "periodo": "2016",
+   "valor": 18.69
+  },
+  {
+   "local": "BR",
+   "categoria": "El Salvador",
+   "periodo": "2016",
+   "valor": 12.04
+  },
+  {
+   "local": "BR",
+   "categoria": "Turquia",
+   "periodo": "2016",
+   "valor": 10.49
+  },
+  {
+   "local": "BR",
+   "categoria": "Américas",
+   "periodo": "2016",
+   "valor": 12.84
+  },
+  {
+   "local": "BR",
+   "categoria": "Alemanha",
+   "periodo": "2016",
+   "valor": 3.26
   },
   {
    "local": "BR",
@@ -1255,51 +1303,87 @@
   },
   {
    "local": "BR",
-   "categoria": "Panamá",
-   "periodo": "2016",
-   "valor": 13.48
+   "categoria": "República Dominicana",
+   "periodo": "2017",
+   "valor": 31.22
   },
   {
    "local": "BR",
-   "categoria": "Japão",
-   "periodo": "2016",
-   "valor": 1.96
-  },
-  {
-   "local": "BR",
-   "categoria": "Índia",
-   "periodo": "2016",
-   "valor": 34.55
-  },
-  {
-   "local": "BR",
-   "categoria": "Honduras",
-   "periodo": "2016",
-   "valor": 16.46
+   "categoria": "Alemanha",
+   "periodo": "2017",
+   "valor": 3.23
   },
   {
    "local": "BR",
    "categoria": "Estados Unidos",
-   "periodo": "2016",
-   "valor": 5.69
+   "periodo": "2017",
+   "valor": 5.62
   },
   {
    "local": "BR",
-   "categoria": "Reino Unido",
-   "periodo": "2016",
-   "valor": 3.83
+   "categoria": "Bolívia",
+   "periodo": "2017",
+   "valor": 20.8
   },
   {
    "local": "BR",
-   "categoria": "Coreia do Sul",
-   "periodo": "2016",
-   "valor": 2.79
+   "categoria": "China",
+   "periodo": "2017",
+   "valor": 6.98
   },
   {
    "local": "BR",
-   "categoria": "Peru",
-   "periodo": "2016",
-   "valor": 13.44
+   "categoria": "El Salvador",
+   "periodo": "2017",
+   "valor": 11.53
+  },
+  {
+   "local": "BR",
+   "categoria": "Paraguai",
+   "periodo": "2017",
+   "valor": 18.14
+  },
+  {
+   "local": "BR",
+   "categoria": "Equador",
+   "periodo": "2017",
+   "valor": 12.18
+  },
+  {
+   "local": "BR",
+   "categoria": "Colômbia",
+   "periodo": "2017",
+   "valor": 13.05
+  },
+  {
+   "local": "BR",
+   "categoria": "Mundo",
+   "periodo": "2017",
+   "valor": 30.02
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2017",
+   "valor": 6.77
+  },
+  {
+   "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2017",
+   "valor": 4.55
+  },
+  {
+   "local": "BR",
+   "categoria": "Panamá",
+   "periodo": "2017",
+   "valor": 13.26
+  },
+  {
+   "local": "BR",
+   "categoria": "Argentina",
+   "periodo": "2017",
+   "valor": 9.4
   },
   {
    "local": "BR",
@@ -1348,48 +1432,6 @@
    "categoria": "África do Sul",
    "periodo": "2017",
    "valor": 26.83
-  },
-  {
-   "local": "BR",
-   "categoria": "Equador",
-   "periodo": "2017",
-   "valor": 12.18
-  },
-  {
-   "local": "BR",
-   "categoria": "Colômbia",
-   "periodo": "2017",
-   "valor": 13.05
-  },
-  {
-   "local": "BR",
-   "categoria": "Mundo",
-   "periodo": "2017",
-   "valor": 30.02
-  },
-  {
-   "local": "BR",
-   "categoria": "Uruguai",
-   "periodo": "2017",
-   "valor": 6.77
-  },
-  {
-   "local": "BR",
-   "categoria": "Canadá",
-   "periodo": "2017",
-   "valor": 4.55
-  },
-  {
-   "local": "BR",
-   "categoria": "Panamá",
-   "periodo": "2017",
-   "valor": 13.26
-  },
-  {
-   "local": "BR",
-   "categoria": "Argentina",
-   "periodo": "2017",
-   "valor": 9.4
   },
   {
    "local": "BR",
@@ -1477,51 +1519,27 @@
   },
   {
    "local": "BR",
-   "categoria": "República Dominicana",
-   "periodo": "2017",
-   "valor": 31.22
-  },
-  {
-   "local": "BR",
    "categoria": "Alemanha",
-   "periodo": "2017",
-   "valor": 3.23
-  },
-  {
-   "local": "BR",
-   "categoria": "Estados Unidos",
-   "periodo": "2017",
-   "valor": 5.62
-  },
-  {
-   "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2017",
-   "valor": 20.8
-  },
-  {
-   "local": "BR",
-   "categoria": "China",
-   "periodo": "2017",
-   "valor": 6.98
-  },
-  {
-   "local": "BR",
-   "categoria": "El Salvador",
-   "periodo": "2017",
-   "valor": 11.53
-  },
-  {
-   "local": "BR",
-   "categoria": "Paraguai",
-   "periodo": "2017",
-   "valor": 18.14
-  },
-  {
-   "local": "BR",
-   "categoria": "França",
    "periodo": "2018",
-   "valor": 3.3
+   "valor": 3.19
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2018",
+   "valor": 6.47
+  },
+  {
+   "local": "BR",
+   "categoria": "México",
+   "periodo": "2018",
+   "valor": 14.05
+  },
+  {
+   "local": "BR",
+   "categoria": "África do Sul",
+   "periodo": "2018",
+   "valor": 25.84
   },
   {
    "local": "BR",
@@ -1588,6 +1606,12 @@
    "categoria": "Turquia",
    "periodo": "2018",
    "valor": 9.68
+  },
+  {
+   "local": "BR",
+   "categoria": "França",
+   "periodo": "2018",
+   "valor": 3.3
   },
   {
    "local": "BR",
@@ -1711,63 +1735,21 @@
   },
   {
    "local": "BR",
-   "categoria": "Alemanha",
-   "periodo": "2018",
-   "valor": 3.19
-  },
-  {
-   "local": "BR",
-   "categoria": "Uruguai",
-   "periodo": "2018",
-   "valor": 6.47
-  },
-  {
-   "local": "BR",
-   "categoria": "México",
-   "periodo": "2018",
-   "valor": 14.05
-  },
-  {
-   "local": "BR",
-   "categoria": "África do Sul",
-   "periodo": "2018",
-   "valor": 25.84
-  },
-  {
-   "local": "BR",
-   "categoria": "Argentina",
+   "categoria": "China",
    "periodo": "2019",
-   "valor": 8.91
+   "valor": 5.97
   },
   {
    "local": "BR",
-   "categoria": "Índia",
+   "categoria": "Estados Unidos",
    "periodo": "2019",
-   "valor": 29.76
+   "valor": 5.52
   },
   {
    "local": "BR",
-   "categoria": "Japão",
+   "categoria": "Equador",
    "periodo": "2019",
-   "valor": 1.82
-  },
-  {
-   "local": "BR",
-   "categoria": "Itália",
-   "periodo": "2019",
-   "valor": 2.62
-  },
-  {
-   "local": "BR",
-   "categoria": "Reino Unido",
-   "periodo": "2019",
-   "valor": 3.82
-  },
-  {
-   "local": "BR",
-   "categoria": "Costa Rica",
-   "periodo": "2019",
-   "valor": 7.91
+   "valor": 11.68
   },
   {
    "local": "BR",
@@ -1846,6 +1828,42 @@
    "categoria": "Guatemala",
    "periodo": "2019",
    "valor": 20.18
+  },
+  {
+   "local": "BR",
+   "categoria": "Argentina",
+   "periodo": "2019",
+   "valor": 8.91
+  },
+  {
+   "local": "BR",
+   "categoria": "Índia",
+   "periodo": "2019",
+   "valor": 29.76
+  },
+  {
+   "local": "BR",
+   "categoria": "Japão",
+   "periodo": "2019",
+   "valor": 1.82
+  },
+  {
+   "local": "BR",
+   "categoria": "Itália",
+   "periodo": "2019",
+   "valor": 2.62
+  },
+  {
+   "local": "BR",
+   "categoria": "Reino Unido",
+   "periodo": "2019",
+   "valor": 3.82
+  },
+  {
+   "local": "BR",
+   "categoria": "Costa Rica",
+   "periodo": "2019",
+   "valor": 7.91
   },
   {
    "local": "BR",
@@ -1933,57 +1951,33 @@
   },
   {
    "local": "BR",
-   "categoria": "China",
-   "periodo": "2019",
-   "valor": 5.97
-  },
-  {
-   "local": "BR",
-   "categoria": "Estados Unidos",
-   "periodo": "2019",
-   "valor": 5.52
-  },
-  {
-   "local": "BR",
-   "categoria": "Equador",
-   "periodo": "2019",
-   "valor": 11.68
-  },
-  {
-   "local": "BR",
-   "categoria": "China",
+   "categoria": "Mundo",
    "periodo": "2020",
-   "valor": 5.53
+   "valor": 29.1
   },
   {
    "local": "BR",
-   "categoria": "Chile",
+   "categoria": "Reino Unido",
    "periodo": "2020",
-   "valor": 5.83
+   "valor": 3.85
   },
   {
    "local": "BR",
-   "categoria": "Costa Rica",
+   "categoria": "El Salvador",
    "periodo": "2020",
-   "valor": 8.11
+   "valor": 10.22
   },
   {
    "local": "BR",
-   "categoria": "Índia",
+   "categoria": "França",
    "periodo": "2020",
-   "valor": 28.33
+   "valor": 3.33
   },
   {
    "local": "BR",
-   "categoria": "Panamá",
+   "categoria": "Honduras",
    "periodo": "2020",
-   "valor": 12.23
-  },
-  {
-   "local": "BR",
-   "categoria": "Rússia",
-   "periodo": "2020",
-   "valor": 4.59
+   "valor": 14.46
   },
   {
    "local": "BR",
@@ -2038,6 +2032,42 @@
    "categoria": "Argentina",
    "periodo": "2020",
    "valor": 8.71
+  },
+  {
+   "local": "BR",
+   "categoria": "China",
+   "periodo": "2020",
+   "valor": 5.53
+  },
+  {
+   "local": "BR",
+   "categoria": "Chile",
+   "periodo": "2020",
+   "valor": 5.83
+  },
+  {
+   "local": "BR",
+   "categoria": "Costa Rica",
+   "periodo": "2020",
+   "valor": 8.11
+  },
+  {
+   "local": "BR",
+   "categoria": "Índia",
+   "periodo": "2020",
+   "valor": 28.33
+  },
+  {
+   "local": "BR",
+   "categoria": "Panamá",
+   "periodo": "2020",
+   "valor": 12.23
+  },
+  {
+   "local": "BR",
+   "categoria": "Rússia",
+   "periodo": "2020",
+   "valor": 4.59
   },
   {
    "local": "BR",
@@ -2137,57 +2167,39 @@
   },
   {
    "local": "BR",
-   "categoria": "Mundo",
-   "periodo": "2020",
-   "valor": 29.1
+   "categoria": "Costa Rica",
+   "periodo": "2021",
+   "valor": 8.34
+  },
+  {
+   "local": "BR",
+   "categoria": "Bolívia",
+   "periodo": "2021",
+   "valor": 16.4
+  },
+  {
+   "local": "BR",
+   "categoria": "México",
+   "periodo": "2021",
+   "valor": 13.1
   },
   {
    "local": "BR",
    "categoria": "Reino Unido",
-   "periodo": "2020",
-   "valor": 3.85
-  },
-  {
-   "local": "BR",
-   "categoria": "El Salvador",
-   "periodo": "2020",
-   "valor": 10.22
-  },
-  {
-   "local": "BR",
-   "categoria": "França",
-   "periodo": "2020",
-   "valor": 3.33
-  },
-  {
-   "local": "BR",
-   "categoria": "Honduras",
-   "periodo": "2020",
-   "valor": 14.46
-  },
-  {
-   "local": "BR",
-   "categoria": "Canadá",
    "periodo": "2021",
-   "valor": 4.55
+   "valor": 3.9
   },
   {
    "local": "BR",
-   "categoria": "Uruguai",
+   "categoria": "Estados Unidos",
    "periodo": "2021",
-   "valor": 6.07
+   "valor": 5.49
   },
   {
    "local": "BR",
-   "categoria": "Índia",
+   "categoria": "Mundo",
    "periodo": "2021",
-   "valor": 26.96
-  },
-  {
-   "local": "BR",
-   "categoria": "Paraguai",
-   "periodo": "2021",
-   "valor": 16.01
+   "valor": 29.26
   },
   {
    "local": "BR",
@@ -2275,6 +2287,30 @@
   },
   {
    "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2021",
+   "valor": 4.55
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2021",
+   "valor": 6.07
+  },
+  {
+   "local": "BR",
+   "categoria": "Índia",
+   "periodo": "2021",
+   "valor": 26.96
+  },
+  {
+   "local": "BR",
+   "categoria": "Paraguai",
+   "periodo": "2021",
+   "valor": 16.01
+  },
+  {
+   "local": "BR",
    "categoria": "Indonésia",
    "periodo": "2021",
    "valor": 16.98
@@ -2347,39 +2383,75 @@
   },
   {
    "local": "BR",
-   "categoria": "Costa Rica",
-   "periodo": "2021",
-   "valor": 8.34
+   "categoria": "Japão",
+   "periodo": "2022",
+   "valor": 1.77
   },
   {
    "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2021",
-   "valor": 16.4
+   "categoria": "Canadá",
+   "periodo": "2022",
+   "valor": 4.61
   },
   {
    "local": "BR",
-   "categoria": "México",
-   "periodo": "2021",
-   "valor": 13.1
+   "categoria": "Panamá",
+   "periodo": "2022",
+   "valor": 11.86
+  },
+  {
+   "local": "BR",
+   "categoria": "Alemanha",
+   "periodo": "2022",
+   "valor": 3.1
+  },
+  {
+   "local": "BR",
+   "categoria": "França",
+   "periodo": "2022",
+   "valor": 3.38
+  },
+  {
+   "local": "BR",
+   "categoria": "Honduras",
+   "periodo": "2022",
+   "valor": 13.58
+  },
+  {
+   "local": "BR",
+   "categoria": "Paraguai",
+   "periodo": "2022",
+   "valor": 15.52
+  },
+  {
+   "local": "BR",
+   "categoria": "Uruguai",
+   "periodo": "2022",
+   "valor": 6.09
   },
   {
    "local": "BR",
    "categoria": "Reino Unido",
-   "periodo": "2021",
-   "valor": 3.9
+   "periodo": "2022",
+   "valor": 3.98
   },
   {
    "local": "BR",
-   "categoria": "Estados Unidos",
-   "periodo": "2021",
-   "valor": 5.49
+   "categoria": "Itália",
+   "periodo": "2022",
+   "valor": 2.39
   },
   {
    "local": "BR",
-   "categoria": "Mundo",
-   "periodo": "2021",
-   "valor": 29.26
+   "categoria": "Costa Rica",
+   "periodo": "2022",
+   "valor": 8.59
+  },
+  {
+   "local": "BR",
+   "categoria": "Venezuela",
+   "periodo": "2022",
+   "valor": 21.17
   },
   {
    "local": "BR",
@@ -2440,54 +2512,6 @@
    "categoria": "Arábia Saudita",
    "periodo": "2022",
    "valor": 5.01
-  },
-  {
-   "local": "BR",
-   "categoria": "França",
-   "periodo": "2022",
-   "valor": 3.38
-  },
-  {
-   "local": "BR",
-   "categoria": "Honduras",
-   "periodo": "2022",
-   "valor": 13.58
-  },
-  {
-   "local": "BR",
-   "categoria": "Paraguai",
-   "periodo": "2022",
-   "valor": 15.52
-  },
-  {
-   "local": "BR",
-   "categoria": "Uruguai",
-   "periodo": "2022",
-   "valor": 6.09
-  },
-  {
-   "local": "BR",
-   "categoria": "Reino Unido",
-   "periodo": "2022",
-   "valor": 3.98
-  },
-  {
-   "local": "BR",
-   "categoria": "Itália",
-   "periodo": "2022",
-   "valor": 2.39
-  },
-  {
-   "local": "BR",
-   "categoria": "Costa Rica",
-   "periodo": "2022",
-   "valor": 8.59
-  },
-  {
-   "local": "BR",
-   "categoria": "Venezuela",
-   "periodo": "2022",
-   "valor": 21.17
   },
   {
    "local": "BR",
@@ -2575,63 +2599,39 @@
   },
   {
    "local": "BR",
-   "categoria": "Japão",
-   "periodo": "2022",
-   "valor": 1.77
+   "categoria": "Brasil",
+   "periodo": "2023",
+   "valor": 12.43
   },
   {
    "local": "BR",
-   "categoria": "Canadá",
-   "periodo": "2022",
-   "valor": 4.61
+   "categoria": "Bolívia",
+   "periodo": "2023",
+   "valor": 14.87
   },
   {
    "local": "BR",
-   "categoria": "Panamá",
-   "periodo": "2022",
-   "valor": 11.86
+   "categoria": "Venezuela",
+   "periodo": "2023",
+   "valor": 21.17
+  },
+  {
+   "local": "BR",
+   "categoria": "Américas",
+   "periodo": "2023",
+   "valor": 11.14
+  },
+  {
+   "local": "BR",
+   "categoria": "Austrália",
+   "periodo": "2023",
+   "valor": 3.13
   },
   {
    "local": "BR",
    "categoria": "Alemanha",
-   "periodo": "2022",
-   "valor": 3.1
-  },
-  {
-   "local": "BR",
-   "categoria": "China",
    "periodo": "2023",
-   "valor": 4.4
-  },
-  {
-   "local": "BR",
-   "categoria": "Canadá",
-   "periodo": "2023",
-   "valor": 4.67
-  },
-  {
-   "local": "BR",
-   "categoria": "Turquia",
-   "periodo": "2023",
-   "valor": 9.8
-  },
-  {
-   "local": "BR",
-   "categoria": "Colômbia",
-   "periodo": "2023",
-   "valor": 10.82
-  },
-  {
-   "local": "BR",
-   "categoria": "Costa Rica",
-   "periodo": "2023",
-   "valor": 8.85
-  },
-  {
-   "local": "BR",
-   "categoria": "Estados Unidos",
-   "periodo": "2023",
-   "valor": 5.49
+   "valor": 3.11
   },
   {
    "local": "BR",
@@ -2707,6 +2707,42 @@
   },
   {
    "local": "BR",
+   "categoria": "China",
+   "periodo": "2023",
+   "valor": 4.4
+  },
+  {
+   "local": "BR",
+   "categoria": "Canadá",
+   "periodo": "2023",
+   "valor": 4.67
+  },
+  {
+   "local": "BR",
+   "categoria": "Turquia",
+   "periodo": "2023",
+   "valor": 9.8
+  },
+  {
+   "local": "BR",
+   "categoria": "Colômbia",
+   "periodo": "2023",
+   "valor": 10.82
+  },
+  {
+   "local": "BR",
+   "categoria": "Costa Rica",
+   "periodo": "2023",
+   "valor": 8.85
+  },
+  {
+   "local": "BR",
+   "categoria": "Estados Unidos",
+   "periodo": "2023",
+   "valor": 5.49
+  },
+  {
+   "local": "BR",
    "categoria": "Arábia Saudita",
    "periodo": "2023",
    "valor": 4.83
@@ -2776,42 +2812,6 @@
    "categoria": "México",
    "periodo": "2023",
    "valor": 12.42
-  },
-  {
-   "local": "BR",
-   "categoria": "Brasil",
-   "periodo": "2023",
-   "valor": 12.43
-  },
-  {
-   "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2023",
-   "valor": 14.87
-  },
-  {
-   "local": "BR",
-   "categoria": "Venezuela",
-   "periodo": "2023",
-   "valor": 21.17
-  },
-  {
-   "local": "BR",
-   "categoria": "Américas",
-   "periodo": "2023",
-   "valor": 11.14
-  },
-  {
-   "local": "BR",
-   "categoria": "Austrália",
-   "periodo": "2023",
-   "valor": 3.13
-  },
-  {
-   "local": "BR",
-   "categoria": "Alemanha",
-   "periodo": "2023",
-   "valor": 3.11
   },
   {
    "local": "BR",
