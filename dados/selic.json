@@ -1,15 +1,10 @@
 {
  "id": "selic",
- "geradoEm": "2026-12-24T18:05:06.540Z",
+ "geradoEm": "2026-12-25T18:05:32.153Z",
  "origem": "api",
  "fonte": "https://www3.bcb.gov.br/sgspub/",
- "ultimoPeriodo": "2026-12-24",
+ "ultimoPeriodo": "2026-12-25",
  "observacoes": [
-  {
-   "local": "BR",
-   "periodo": "2024-10-15",
-   "valor": 10.75
-  },
   {
    "local": "BR",
    "periodo": "2024-10-16",
@@ -4008,6 +4003,11 @@
   {
    "local": "BR",
    "periodo": "2026-12-24",
+   "valor": 13.75
+  },
+  {
+   "local": "BR",
+   "periodo": "2026-12-25",
    "valor": 13.75
   }
  ]
