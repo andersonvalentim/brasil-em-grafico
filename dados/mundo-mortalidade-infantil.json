@@ -1,6 +1,6 @@
 {
  "id": "mundo-mortalidade-infantil",
- "geradoEm": "2026-12-25T18:05:29.713Z",
+ "geradoEm": "2026-12-29T19:24:19.946Z",
  "origem": "api",
  "fonte": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-(probability-of-dying-between-birth-and-age-1-per-1000-live-births)",
  "ultimoPeriodo": "2024",
@@ -1519,12 +1519,6 @@
   },
   {
    "local": "BR",
-   "categoria": "Bolívia",
-   "periodo": "2018",
-   "valor": 19.57
-  },
-  {
-   "local": "BR",
    "categoria": "Reino Unido",
    "periodo": "2018",
    "valor": 3.81
@@ -1732,6 +1726,12 @@
    "categoria": "África do Sul",
    "periodo": "2018",
    "valor": 25.84
+  },
+  {
+   "local": "BR",
+   "categoria": "Bolívia",
+   "periodo": "2018",
+   "valor": 19.57
   },
   {
    "local": "BR",

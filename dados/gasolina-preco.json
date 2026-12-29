@@ -1,150 +1,10 @@
 {
  "id": "gasolina-preco",
- "geradoEm": "2026-12-19T16:16:01.508Z",
+ "geradoEm": "2026-12-29T19:23:25.450Z",
  "origem": "api",
  "fonte": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
- "ultimoPeriodo": "2026-12-19",
+ "ultimoPeriodo": "2026-12-26",
  "observacoes": [
-  {
-   "local": "AC",
-   "periodo": "2025-11-01",
-   "valor": 7.39
-  },
-  {
-   "local": "AL",
-   "periodo": "2025-11-01",
-   "valor": 6.18
-  },
-  {
-   "local": "AM",
-   "periodo": "2025-11-01",
-   "valor": 7.03
-  },
-  {
-   "local": "AP",
-   "periodo": "2025-11-01",
-   "valor": 6.06
-  },
-  {
-   "local": "BA",
-   "periodo": "2025-11-01",
-   "valor": 6.21
-  },
-  {
-   "local": "BR",
-   "periodo": "2025-11-01",
-   "valor": 6.17
-  },
-  {
-   "local": "CE",
-   "periodo": "2025-11-01",
-   "valor": 6.25
-  },
-  {
-   "local": "DF",
-   "periodo": "2025-11-01",
-   "valor": 6.05
-  },
-  {
-   "local": "ES",
-   "periodo": "2025-11-01",
-   "valor": 6.24
-  },
-  {
-   "local": "GO",
-   "periodo": "2025-11-01",
-   "valor": 6.31
-  },
-  {
-   "local": "MA",
-   "periodo": "2025-11-01",
-   "valor": 5.8
-  },
-  {
-   "local": "MG",
-   "periodo": "2025-11-01",
-   "valor": 5.94
-  },
-  {
-   "local": "MS",
-   "periodo": "2025-11-01",
-   "valor": 5.93
-  },
-  {
-   "local": "MT",
-   "periodo": "2025-11-01",
-   "valor": 6.26
-  },
-  {
-   "local": "PA",
-   "periodo": "2025-11-01",
-   "valor": 6.24
-  },
-  {
-   "local": "PB",
-   "periodo": "2025-11-01",
-   "valor": 5.88
-  },
-  {
-   "local": "PE",
-   "periodo": "2025-11-01",
-   "valor": 6.43
-  },
-  {
-   "local": "PI",
-   "periodo": "2025-11-01",
-   "valor": 5.77
-  },
-  {
-   "local": "PR",
-   "periodo": "2025-11-01",
-   "valor": 6.47
-  },
-  {
-   "local": "RJ",
-   "periodo": "2025-11-01",
-   "valor": 6.1
-  },
-  {
-   "local": "RN",
-   "periodo": "2025-11-01",
-   "valor": 6.32
-  },
-  {
-   "local": "RO",
-   "periodo": "2025-11-01",
-   "valor": 6.83
-  },
-  {
-   "local": "RR",
-   "periodo": "2025-11-01",
-   "valor": 6.95
-  },
-  {
-   "local": "RS",
-   "periodo": "2025-11-01",
-   "valor": 6.17
-  },
-  {
-   "local": "SC",
-   "periodo": "2025-11-01",
-   "valor": 6.32
-  },
-  {
-   "local": "SE",
-   "periodo": "2025-11-01",
-   "valor": 6.53
-  },
-  {
-   "local": "SP",
-   "periodo": "2025-11-01",
-   "valor": 6.03
-  },
-  {
-   "local": "TO",
-   "periodo": "2025-11-01",
-   "valor": 6.5
-  },
   {
    "local": "AC",
    "periodo": "2025-11-08",
@@ -8379,6 +8239,146 @@
    "local": "TO",
    "periodo": "2026-12-19",
    "valor": 6.79
+  },
+  {
+   "local": "AC",
+   "periodo": "2026-12-26",
+   "valor": 7.39
+  },
+  {
+   "local": "AL",
+   "periodo": "2026-12-26",
+   "valor": 6.43
+  },
+  {
+   "local": "AM",
+   "periodo": "2026-12-26",
+   "valor": 6.3
+  },
+  {
+   "local": "AP",
+   "periodo": "2026-12-26",
+   "valor": 6.24
+  },
+  {
+   "local": "BA",
+   "periodo": "2026-12-26",
+   "valor": 6.41
+  },
+  {
+   "local": "BR",
+   "periodo": "2026-12-26",
+   "valor": 6.44
+  },
+  {
+   "local": "CE",
+   "periodo": "2026-12-26",
+   "valor": 6.66
+  },
+  {
+   "local": "DF",
+   "periodo": "2026-12-26",
+   "valor": 6.46
+  },
+  {
+   "local": "ES",
+   "periodo": "2026-12-26",
+   "valor": 6.51
+  },
+  {
+   "local": "GO",
+   "periodo": "2026-12-26",
+   "valor": 6.25
+  },
+  {
+   "local": "MA",
+   "periodo": "2026-12-26",
+   "valor": 6.12
+  },
+  {
+   "local": "MG",
+   "periodo": "2026-12-26",
+   "valor": 6.36
+  },
+  {
+   "local": "MS",
+   "periodo": "2026-12-26",
+   "valor": 6.42
+  },
+  {
+   "local": "MT",
+   "periodo": "2026-12-26",
+   "valor": 6.69
+  },
+  {
+   "local": "PA",
+   "periodo": "2026-12-26",
+   "valor": 6.26
+  },
+  {
+   "local": "PB",
+   "periodo": "2026-12-26",
+   "valor": 6.22
+  },
+  {
+   "local": "PE",
+   "periodo": "2026-12-26",
+   "valor": 6.6
+  },
+  {
+   "local": "PI",
+   "periodo": "2026-12-26",
+   "valor": 6.43
+  },
+  {
+   "local": "PR",
+   "periodo": "2026-12-26",
+   "valor": 6.67
+  },
+  {
+   "local": "RJ",
+   "periodo": "2026-12-26",
+   "valor": 6.62
+  },
+  {
+   "local": "RN",
+   "periodo": "2026-12-26",
+   "valor": 5.97
+  },
+  {
+   "local": "RO",
+   "periodo": "2026-12-26",
+   "valor": 7.39
+  },
+  {
+   "local": "RR",
+   "periodo": "2026-12-26",
+   "valor": 7.57
+  },
+  {
+   "local": "RS",
+   "periodo": "2026-12-26",
+   "valor": 6.37
+  },
+  {
+   "local": "SC",
+   "periodo": "2026-12-26",
+   "valor": 6.31
+  },
+  {
+   "local": "SE",
+   "periodo": "2026-12-26",
+   "valor": 6.81
+  },
+  {
+   "local": "SP",
+   "periodo": "2026-12-26",
+   "valor": 6.36
+  },
+  {
+   "local": "TO",
+   "periodo": "2026-12-26",
+   "valor": 6.95
   }
  ]
 }
